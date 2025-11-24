@@ -1,0 +1,20 @@
+[package]
+name = "sci-find-peaks"
+version = "0.1.0"
+edition = "2021"
+description = "A Rust port of SciPy's find_peaks function, designed to match SciPy's behavior exactly."
+license = "MIT"
+repository = "https://github.com/beneficial01/sci-find-peaks"
+readme = "README.md"
+keywords = ["scipy", "signal-processing", "peaks", "find-peaks", "science"]
+categories = ["science", "algorithms", "mathematics"]
+
+[dependencies]
+approx = "0.5.1"
+csv = "1.4.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+thiserror = "2.0.17"
+
+[dev-dependencies]
+plotters = "0.3.5"
